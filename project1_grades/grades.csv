@@ -1,0 +1,10 @@
+Name,Scores,Grades
+Michael Zapien,88 50 74,A D B
+Michael Zapien,50 90,D A
+Michael Zapien,67 86 87 88,C A A A
+Michael Zapien,"[67, 84, 87, 89]","['D', 'B', 'B', 'B']"
+Michael Zapien,"[67, 89, 88, 76]","['D', 'B', 'B', 'C']"
+Michael Zapien,"[65, 55, 55, 88]","['D', 'F', 'F', 'B']"
+Michael Zapien,"[88, 78, 88]","['B', 'C', 'B']"
+Michael Zapien,"[34, 98, 45, 66]","['F', 'A', 'F', 'D']"
+Michael Zapien,"[77, 89, 98, 54]","['C', 'B', 'A', 'F']"
